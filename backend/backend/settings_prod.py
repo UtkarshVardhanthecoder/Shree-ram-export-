@@ -5,7 +5,7 @@ import dj_database_url
 
 SECRET_KEY = os.environ.get('SECRET_KEY', 'change-me-in-production')
 
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = [
     '.onrender.com',
@@ -16,7 +16,7 @@ ALLOWED_HOSTS = [
 # Allow your Vercel frontend domain
 _frontend_url = os.environ.get('FRONTEND_URL', '').strip()
 CORS_ALLOWED_ORIGINS = [
-    'https://maison-seven-pi.vercel.app',
+    'https://shree-ram-export-hfxo.vercel.app',
 ]
 # Also add any extra URL from env var
 if _frontend_url.startswith('http') and _frontend_url not in CORS_ALLOWED_ORIGINS:
