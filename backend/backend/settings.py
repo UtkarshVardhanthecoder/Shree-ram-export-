@@ -81,7 +81,9 @@ MEDIA_ROOT = BASE_DIR / 'media'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # CORS
-CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOWED_ORIGINS = [
+    "https://shree-ram-export-hfxo.vercel.app",
+]
 CORS_ALLOW_CREDENTIALS = True
 
 # REST Framework
